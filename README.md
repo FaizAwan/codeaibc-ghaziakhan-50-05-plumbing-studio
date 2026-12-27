@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-50-05-plumbing-studio
-50-05-plumbing-studio by Ghazia Khan
+# 50-05-plumbing-studio
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/50-05-plumbing-studio/
